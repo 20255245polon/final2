@@ -1,0 +1,68 @@
+body {
+    background-color: rgb(223, 242, 255);
+    color: rgb(3, 13, 37);
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+nav {
+    margin-top: 20px ;
+    padding: 10px;
+    background-color: rgb(119, 150, 180);
+    color: aliceblue;
+  
+}
+
+a {
+    margin-right: 20px;
+    margin-left: 20px;
+    color: rgb(3, 13, 37);
+    padding: 5px;
+}
+
+a:hover {
+    color: rgb(3, 13, 37);
+    background-color: rgb(248, 240, 255);
+    cursor: pointer;
+}
+
+header {
+    padding: 50px;
+    height: 50px;
+    font-family: Georgia;
+    background-color: rgb(26, 43, 78);
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+section {
+    padding: 30px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 40px;
+    background-color: rgb(157, 186, 218);
+    border-radius: 30px;
+}
+
+ul {
+    color: rgb(2, 70, 155);
+    list-style-type: none;
+}
+
+li {
+    bu
+}
+
+p {
+    line-height: 20px;
+    font-family: Arial;
+}
+
+footer {
+    background-color: rgb(187, 203, 230);
+    margin-top: 40px;
+    padding: 1px;
+    text-align: center;
+    font-size: 10px;
+}
+
